@@ -1,5 +1,7 @@
 > Pre-existing Bias 
 
+Pre-existing is a result of social ideologies and policies, and these biases may affect the minds of algorithm designers. So that will result in inaccurate results.
+
 > Technical Bias
 
 > Emergent Bias 
