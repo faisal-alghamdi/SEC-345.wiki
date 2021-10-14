@@ -13,6 +13,14 @@
 * Software compliance/licensing risks occur when an organization licenses software from a vendor and intentionally or accidentally runs afoul of usage limitations that
 
 
+> Risk Calculation has to types 
+
+* The likelihood of occurrence , or probability, that the risk will occur. We might express this as the percent chance that a threat will exploit a vulnerability over a specified period of time, such as within the next year.
+
+* The magnitude of the impact that the risk will have on the organization if it does occur. We might express this as the financial cost that we will incur as the result of a risk, although there are other possible measures.
+
+
+
 
 
 > A major part of Risk Management is determining what to do about risks!
