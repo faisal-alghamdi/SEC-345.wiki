@@ -57,11 +57,15 @@ A possible (but unacceptable) response to risk is to reject risk or ignore risk 
 
 
 > Risk Register
+
 A document that inventories all of the identified risks to an organization or system 
 Used to record and track the following: 
+
 `Identify risks`
 
-`Evaluate the severity and prioritize those risks`. 
-`Prescribe responses to reduce or eliminate the risks`. 
+`Evaluate the severity and prioritize those risks`
+
+`Prescribe responses to reduce or eliminate the risks`
+ 
 `Track the progress of risk mitigation`
 
