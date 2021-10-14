@@ -69,3 +69,10 @@ Used to record and track the following:
  
 `Track the progress of risk mitigation`
 
+
+
+> Inherent risk
+
+The level of natural or default risk that exists in an environment, or system prior to any risk management efforts being performed. 
+
+Inherent risk is also known as `initial risk` or `starting risk`
