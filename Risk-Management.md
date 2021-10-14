@@ -118,3 +118,19 @@ Risk that is introduced with the introduction of the countermeasure to an enviro
 
 A conception of total risk is:
 threats + vulnerabilities + asset value = `total risk` and total risk – controls gap = `residual risk`
+
+
+
+> This is what the `DRP` documentation must include the items
+
+`Notification lists` A list of people and businesses to notify in case of a disaster.
+
+`Contact information` Phone numbers and contact information for employees, vendors, data recovery agencies, and offsite facilities.
+
+`Networking and facilities diagrams` Blueprints and diagrams of all networking and facilities infrastructure so they can be re-created at the new site.
+
+`System configurations` Configuration information for all servers, applications, and networking equipment.
+
+`Backup restoration procedures` Step-by-step information on how to restore data from the backup media.
+
+`Location of backup and licensing media` To reinstall the servers, you will need the operating system software, the appropriate license keys, and the backup media. These should be stored in a safe location so that they are ready and available during the installation process.
