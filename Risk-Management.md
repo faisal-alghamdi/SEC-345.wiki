@@ -134,3 +134,18 @@ threats + vulnerabilities + asset value = `total risk` and total risk – contro
 `Backup restoration procedures` Step-by-step information on how to restore data from the backup media.
 
 `Location of backup and licensing media` To reinstall the servers, you will need the operating system software, the appropriate license keys, and the backup media. These should be stored in a safe location so that they are ready and available during the installation process.
+
+
+> Reliability Factors
+
+Several industry-standard terms are used in the IT world to refer to the reliability of services and hardware products. These terms are often used in maintenance contracts that identify how long it takes a manufacturer or a service company to repair a failed service or server. 
+
+* Mean time to repair (MTTR)
+
+* Mean time to failure (MTTF) 
+
+* Mean time between failures (MTBF) 
+
+* Recovery time objective (RTO) 
+
+* Recovery point objective (RPO) 
