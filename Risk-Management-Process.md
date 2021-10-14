@@ -76,3 +76,20 @@ Used to record and track the following:
 The level of natural or default risk that exists in an environment, or system prior to any risk management efforts being performed. 
 
 Inherent risk is also known as `initial risk` or `starting risk`
+
+
+
+> Residual Risk:
+
+residual risk is the risk that `management` has `chosen to accept` rather than mitigate. 
+
+
+> Control Risk
+
+Risk that is introduced with the introduction of the countermeasure to an environment. 
+
+
+> Total risk is the amount of risk an organization would face if no safeguards were implemented. 
+
+A conception of total risk is:
+threats + vulnerabilities + asset value = `total risk` and total risk – controls gap = `residual risk`
