@@ -1,9 +1,7 @@
 # Health Insurance Portability and Accountability Act (HIPAA)
 Who must comply?
 
-* . Healthcare provider 
-1-Any provider such as Doctor, Clinics, Dentists, etc
-2-Any individual or group plan such as,company health plans,Government program that pay for health care,etc.
+* . Healthcare provider  
 * . Health plans
 * . Healthcare clearinghouses
 * . Business associates
