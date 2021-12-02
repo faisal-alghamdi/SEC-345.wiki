@@ -1,10 +1,39 @@
 # Health Insurance Portability and Accountability Act (HIPAA)
 Who must comply?
-* . Healthcare provider
+
+* . Healthcare provider 
+Focus on Security Rule, Privacy Rule, and Breach Notification Rule
 * . Health plans
 * . Healthcare clearinghouses
 * . Business associates
-Focus on Security Rule, Privacy Rule, and Breach Notification Rule
+
+> . Security rule
+
+* Administrative, creating policy.
+ 
+* physical control access areas of data storage
+
+> . Privacy Rule
+ 
+* National standard to protect individuals medical records and other health information.
+
+* Requires safeguards to protect privacy of personal health info.
+
+* Sets Limits and conditions on use and disclosures of personal health 
+info information.
+* Gives patients rights over health info 
+* Rule which patients interact with the most 
+
+> Breach Notification Rule
+
+* Requires entities to provide notification following a breach of protected health information. 
+
+
+
+.......................
+* Requires safeguard 
+ 
+* Technical, Protect communication of PHI over open network
 # Payment Card Industry Data Security Standard (PCI-DSS)
 
 # Gramm-Leach-Bliley (GLBA) and Sarbanes-Oxley (SOX)
