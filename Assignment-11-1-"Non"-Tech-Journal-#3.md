@@ -2,7 +2,8 @@
 Who must comply?
 
 * . Healthcare provider 
-Focus on Security Rule, Privacy Rule, and Breach Notification Rule
+1-Any provider such as Doctor, Clinics, Dentists, etc
+2-Any individual or group plan such as,company health plans,Government program that pay for health care,etc.
 * . Health plans
 * . Healthcare clearinghouses
 * . Business associates
@@ -28,6 +29,9 @@ info information.
 
 * Requires entities to provide notification following a breach of protected health information. 
 
+* Needs to be reported "without" reasonable delay" or culd result in HIPPA Violation
+1- 500 people must notify prominent media outlet 
+2- 500 people Notify HHS
 
 
 .......................
