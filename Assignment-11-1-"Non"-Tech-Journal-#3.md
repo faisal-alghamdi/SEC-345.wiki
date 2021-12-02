@@ -12,6 +12,8 @@ Breach Notification rule \ Effective as of September 23, 2009
 
 Omnibus Final rule \ Effective as of march 26,2013
 
+> General Description
+
 > Who must comply?
 
 * . Healthcare provider  
