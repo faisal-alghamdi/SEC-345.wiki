@@ -2,15 +2,15 @@
 
 > History 
 
-HIPAA signed into law august 21,1996
+* HIPAA signed into law august 21,1996
 
-Privacy rule \ compliance date was April 14,2003 
+* Privacy rule \ compliance date was April 14,2003 
 
-Security rule \Compliance date was April 21,2005 
+* Security rule \Compliance date was April 21,2005 
 
-Breach Notification rule \ Effective as of September 23, 2009
+* Breach Notification rule \ Effective as of September 23, 2009
 
-Omnibus Final rule \ Effective as of march 26,2013
+* Omnibus Final rule \ Effective as of march 26,2013
 
 > General Description
 
