@@ -66,6 +66,16 @@ info information.
 
 # Payment Card Industry Data Security Standard (PCI-DSS)
 
+> History
+
+* First iteration December 2004 latest version 3.2.1 released on May 2018
+
+> Who must comply?
+
+* Industry Stakeholders
+
+* All businesses that process, store, or transmit payment card information are required to comply with the PCI DSS.
+
 # Gramm-Leach-Bliley (GLBA) and Sarbanes-Oxley (SOX)
 
 Focus on the cybersecurity implications
