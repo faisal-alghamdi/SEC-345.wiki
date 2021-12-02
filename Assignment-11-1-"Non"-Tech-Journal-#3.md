@@ -1,13 +1,18 @@
 # Health Insurance Portability and Accountability Act (HIPAA)
 
-History 
+> History 
 
 HIPAA signed into law august 21,1996
 
 Privacy rule \ compliance date was April 14,2003 
 
+Security rule \Compliance date was April 21,2005 
 
-Who must comply?
+Breach Notification rule \ Effective as of September 23, 2009
+
+Omnibus Final rule \ Effective as of march 26,2013
+
+> Who must comply?
 
 * . Healthcare provider  
 * . Health plans
