@@ -1,4 +1,12 @@
 # Health Insurance Portability and Accountability Act (HIPAA)
+
+History 
+
+HIPAA signed into law august 21,1996
+
+Privacy rule \ compliance date was April 14,2003 
+
+
 Who must comply?
 
 * . Healthcare provider  
@@ -27,7 +35,7 @@ info information.
 
 * Requires entities to provide notification following a breach of protected health information. 
 
-* Needs to be reported "without" reasonable delay" or culd result in HIPPA Violation
+* Needs to be reported "without" reasonable delay" or could result in HIPPA Violation
 1- 500 people must notify prominent media outlet 
 2- 500 people Notify HHS
 
