@@ -59,7 +59,8 @@ info information.
 
 * Required for many organization to be compliant
 * Improves security of data across healthcare industry
-* adds base level of trust 
+* adds base level of trust.
+* Requirement to report breaches increases transparency. 
 
 .......................
 
