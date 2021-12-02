@@ -16,9 +16,12 @@
 
 * Address use and disclosure of personal Health information
  
-* Contains standards for individual rights to understand and control how their health info is used
+* Contains standards for individual rights to understand and control how their health info is used.
 
- 
+* Intended to insure health information is protected while allowing hospitals to efficiently use the information.
+
+* Balance between use of information and protecting privacy. 
+
 
 > Who must comply?
 
@@ -52,11 +55,14 @@ info information.
 1- 500 people must notify prominent media outlet 
 2- 500 people Notify HHS
 
+> Benefits/Value
+
+* Required for many organization to be compliant
+* Improves security of data across healthcare industry
+* adds base level of trust 
 
 .......................
-* Requires safeguard 
- 
-* Technical, Protect communication of PHI over open network
+
 # Payment Card Industry Data Security Standard (PCI-DSS)
 
 # Gramm-Leach-Bliley (GLBA) and Sarbanes-Oxley (SOX)
