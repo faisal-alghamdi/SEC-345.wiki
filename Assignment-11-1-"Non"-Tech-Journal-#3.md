@@ -14,6 +14,12 @@ Omnibus Final rule \ Effective as of march 26,2013
 
 > General Description
 
+* Address use and disclosure of personal Health information
+ 
+* Contains standards for individual rights to understand and control how their health info is used
+
+ 
+
 > Who must comply?
 
 * . Healthcare provider  
