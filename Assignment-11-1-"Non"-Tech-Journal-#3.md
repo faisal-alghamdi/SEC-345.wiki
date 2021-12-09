@@ -80,3 +80,62 @@ info information.
 
 Focus on the cybersecurity implications
 # General Data Protection Regulatio
+
+# PCI-DSS
+
+> What us PCI-DSS
+
+* Payment Cards industry Date Security Standard.
+
+
+> PCI-DSS History
+
+* First iteration Dec 2004 lastest version 3.2.1 released on may 2018
+
+> Who?
+
+* PC1 founding member-American Express, Discover Financial Service.
+
+> who must comply
+
+* Industry Stakeholders
+
+* All business that process ,Store or transmit payment.
+
+> what are the enforcement methods?
+
+* Having a DSI certificate is not required, but may cause additional fees during 
+payment processing and validation
+
+* Failure to comply to regulation standards will result in the revocation of PCI 
+compliance certification
+
+* Enforcement is carried out by the merchant bank that is responsible for the company
+( companies like , Visa, MasterCard, American Express, Discover Financial 
+Services, JCB International)
+
+* PCI compliance fines vary in amount depending on company size, duration, 
+and scope of noncompliance but range from 5,000 to $100,000 a month 
+
+> Organization Compliance
+
+* The difficulty for compliance differs based on organization size and available resources
+
+* The hardest to implement might be tracking all network data and resources due to the constant 
+financial requirement and/or need for dedicated personnel strictly for data protection
+
+* Controls 10 and 11 require dedicated time to implement and manage consistently, especially when 
+considering the impact of workflow within the company. 
+
+> Benefits of PCI-DSS 
+
+* PCI-DSS created a unformed standard regarding data security for the 
+payment card industry. 
+
+* The Regulation seems to be updated every couple of years ensuring that new 
+issues are addressed. 
+
+* The implementation of security now means that down the line, the cost of 
+data loss would be less than if you had no security in place
+
+
