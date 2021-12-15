@@ -139,3 +139,95 @@ issues are addressed.
 data loss would be less than if you had no security in place
 
 
+# GDPR
+
+> History 
+
+* 1950 European convention on human rights
+ 
+* Put into effect on May 25,2015
+
+> Who Must Comply? 
+
+* Organization that have at least 250 employees or conduct higher-risk data processing.
+
+* Any entity which collects or processes the personal data of residents of the EU.
+
+* Organization that are within the EU or have customers located in the EU   
+
+> Controls / Requirements.
+
+* Create a comprehensive Privacy Policy 
+
+* Let users know you are using cookies or other tracking technologies.
+
+* Explain what your cookies are doing and why.
+ 
+
+> Penalties
+
+* Penalties for non-compliance include fines.
+
+> Benefits/value of the regulation.
+
+* Easy to digest
+
+* Easy to get the checklist and have people help you in understanding the process
+
+* Strongly Values the customer privacy.
+
+
+> GLBA
+
+> GLBA History  
+
+* Enacted November 12,1999 under President Bill Clinton.
+
+* The Glass-Stegall Act was created to protect bank depositors from risk especially stock market volatility after the 1929 stock market crash.
+
+> SOX History
+
+* SOX (Sabanes-oxley Act of 2002) was passed in Congress on July 30,2002 
+
+
+> Controls-GLBA 
+
+* GLBA compliance requires financial organization to create to create and disclose a privacy policy and clearly state how they collect personal information about their customer and intend to use it.
+
+
+> Controls -SOX
+
+1- Section 302 
+
+2- Section 404
+
+3- Section 802 
+
+> Enforcement Mechanisms.
+
+> GLBA
+
+* Enforced by the FTC (Federal Trade Commission)
+
+* Penalties 
+
+Institution-up to $100,000 per violation.
+
+Individuals-up to $10,000 per violation and 5 years imprisonment.
+
+
+> SOX 
+
+* Enforced by the SEC (Securities and Exchange Commission)
+
+* Penalties
+
+Executives ---up to $1 million- and 10-years imprisonment. 
+
+Willingly Certify noncompliant financial reports increases penalties to up to $5 million- and 20-years imprisonment.
+
+> Benefits
+
+* More financial transparency between companies and shareholders.
+* SOX combats frauds and holds corporations accountable for fraudulent activates.  
+ 
