@@ -10,8 +10,6 @@ For example, the facial recognition software that is used with CCTV cameras. It 
 
 It is a bias based on new or unexpected algorithms.
 
-........................
-
 * Anchoring bias.
 
 * Availability heuristic.
