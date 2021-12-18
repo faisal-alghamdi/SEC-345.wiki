@@ -39,7 +39,7 @@ It is a bias based on new or unexpected algorithms.
 * The life of the system development needs a framework that integrates the activities of security, privacy and electronic supply chain risk management. RMF can be applied to new and old systems and any type of technology such as Internet of things and control systems within any organization, regardless of the size and sector.
 
 
-Summary of RMF tasks
+> Summary of RMF tasks
 
 Prepare tasks.
 
